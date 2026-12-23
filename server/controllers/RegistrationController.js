@@ -7,6 +7,7 @@ const RegistrationController = async (req, res) => {
       message: "all filds are required",
     });
   }
+  
   let data = new User({
     fullName: fullName,
     email: email,

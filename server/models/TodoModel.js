@@ -18,7 +18,7 @@ const TodoSchema=new Schema({
         ref:"Category",
         required:true
     },
-    owener:{
+    owner:{
         type:Schema.Types.ObjectId,
         ref:"User",
         required:true
