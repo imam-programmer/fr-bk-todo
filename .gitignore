@@ -1,0 +1,47 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build files
+dist/
+build/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Testing
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Package manager
+.npm/
+.yarn/
+
+# Runtime files
+pids/
+*.pid
+*.seed
